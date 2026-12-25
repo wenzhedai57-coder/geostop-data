@@ -1,0 +1,9 @@
+Probabilities,Audit test,Development: worst violation,Development: release score,"Orne, n = 100","Orne, n = 400","Gers, n = 100","Gers, n = 400",Second blind test: worst violation
+Boosted trees,Reference labels,10.4,31.7,2.5 / 6.6,5.4 / 22.2,1.7 / 0.6,6.7 / 2.7,8.8
+Boosted trees,Audit mode,20.8,33.4,4.2 / 8.0,9.6 / 24.2,3.8 / 1.4,7.9 / 2.9,11.7
+Boosted trees,"A1, wild cluster bootstrap",25.3,36.5,5.0 / 13.7,7.9 / 25.8,7.5 / 2.1,10.8 / 4.6,15.0
+Boosted trees,"A2, γ from the source",21.2,33.8,4.2 / 11.5,7.1 / 24.4,5.0 / 1.6,7.9 / 3.0,11.7
+ELECTS,Reference labels,7.5,35.7,4.6 / 24.4,12.1 / 45.0,2.9 / 0.4,2.1 / 0.3,12.1
+ELECTS,Audit mode,11.2,36.6,10.0 / 28.9,22.1 / 49.7,0.4 / 0.1,3.8 / 0.5,22.1
+ELECTS,"A1, wild cluster bootstrap",17.0,43.5,7.5 / 38.0,21.2 / 52.4,2.9 / 0.4,9.2 / 1.1,21.2
+ELECTS,"A2, γ from the source (selected)",11.5,37.0,7.9 / 30.6,18.8 / 49.2,1.7 / 0.3,3.8 / 0.5,18.8

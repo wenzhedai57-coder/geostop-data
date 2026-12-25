@@ -1,0 +1,233 @@
+table,table_row,method,audit_n,group,alpha,violation_pct,release_pct,reported
+3,1,Uncalibrated confidence (≥ 1 − α),,Brittany,0.10,15.6,47.3,1
+3,1,Uncalibrated confidence (≥ 1 − α),,US states,0.10,53.6,65.1,1
+3,1,Uncalibrated confidence (≥ 1 − α),,US years,0.10,50.0,68.8,1
+3,1,Uncalibrated confidence (≥ 1 − α),,US forward,0.10,43.8,72.9,1
+3,1,Uncalibrated confidence (≥ 1 − α),,Blind: Mayenne,0.10,50.0,38.5,1
+3,1,Uncalibrated confidence (≥ 1 − α),,Blind: Eure-et-Loir,0.10,100.0,39.5,1
+3,2,i.i.d. calibration (binomial),,Brittany,0.10,59.6,56.9,1
+3,2,i.i.d. calibration (binomial),,US states,0.10,62.3,76.0,1
+3,2,i.i.d. calibration (binomial),,US years,0.10,61.0,78.3,1
+3,2,i.i.d. calibration (binomial),,US forward,0.10,56.2,78.6,1
+3,2,i.i.d. calibration (binomial),,Blind: Mayenne,0.10,67.5,43.9,1
+3,2,i.i.d. calibration (binomial),,Blind: Eure-et-Loir,0.10,95.4,44.8,1
+3,3,"i.i.d. calibration, block test",,Brittany,0.10,62.7,56.8,1
+3,3,"i.i.d. calibration, block test",,US states,0.10,64.1,74.1,1
+3,3,"i.i.d. calibration, block test",,US years,0.10,53.8,75.0,1
+3,3,"i.i.d. calibration, block test",,US forward,0.10,47.9,72.3,1
+3,3,"i.i.d. calibration, block test",,Blind: Mayenne,0.10,69.6,42.7,1
+3,3,"i.i.d. calibration, block test",,Blind: Eure-et-Loir,0.10,97.5,41.3,1
+3,4,Region-robust,,Brittany,0.10,53.1,54.1,1
+3,4,Region-robust,,US states,0.10,29.5,59.9,1
+3,4,Region-robust,,US years,0.10,53.3,75.2,1
+3,4,Region-robust,,US forward,0.10,50.2,76.6,1
+3,4,Region-robust,,Blind: Mayenne,0.10,45.0,36.6,1
+3,4,Region-robust,,Blind: Eure-et-Loir,0.10,70.4,29.5,1
+3,5,Geographically weighted,,Brittany,0.10,61.9,57.2,1
+3,5,Geographically weighted,,US states,0.10,61.8,75.1,1
+3,5,Geographically weighted,,US years,0.10,,,0
+3,5,Geographically weighted,,US forward,0.10,,,0
+3,5,Geographically weighted,,Blind: Mayenne,0.10,70.8,44.7,1
+3,5,Geographically weighted,,Blind: Eure-et-Loir,0.10,95.4,46.5,1
+3,6,Importance weighting (clipped),,Brittany,0.10,39.0,53.2,1
+3,6,Importance weighting (clipped),,US states,0.10,50.6,64.8,1
+3,6,Importance weighting (clipped),,US years,0.10,46.1,71.2,1
+3,6,Importance weighting (clipped),,US forward,0.10,33.1,68.3,1
+3,6,Importance weighting (clipped),,Blind: Mayenne,0.10,56.7,41.3,1
+3,6,Importance weighting (clipped),,Blind: Eure-et-Loir,0.10,83.8,38.3,1
+3,7,COPA (Almeida et al. 2025),,Brittany,0.10,94.3,72.8,1
+3,7,COPA (Almeida et al. 2025),,US states,0.10,54.1,85.7,1
+3,7,COPA (Almeida et al. 2025),,US years,0.10,62.5,95.9,1
+3,7,COPA (Almeida et al. 2025),,US forward,0.10,55.0,93.1,1
+3,7,COPA (Almeida et al. 2025),,Blind: Mayenne,0.10,100.0,99.7,1
+3,7,COPA (Almeida et al. 2025),,Blind: Eure-et-Loir,0.10,92.5,91.5,1
+3,8,COPA on GeoStop’s eligible set,,Brittany,0.10,4.0,29.6,1
+3,8,COPA on GeoStop’s eligible set,,US states,0.10,1.3,0.1,1
+3,8,COPA on GeoStop’s eligible set,,US years,0.10,1.8,0.8,1
+3,8,COPA on GeoStop’s eligible set,,US forward,0.10,0.0,0.0,1
+3,8,COPA on GeoStop’s eligible set,,Blind: Mayenne,0.10,0.0,0.0,1
+3,8,COPA on GeoStop’s eligible set,,Blind: Eure-et-Loir,0.10,0.0,0.0,1
+3,9,"Eligible set, naive threshold",,Brittany,0.10,15.6,30.3,1
+3,9,"Eligible set, naive threshold",,US states,0.10,66.1,3.4,1
+3,9,"Eligible set, naive threshold",,US years,0.10,45.8,9.8,1
+3,9,"Eligible set, naive threshold",,US forward,0.10,50.0,7.0,1
+3,9,"Eligible set, naive threshold",,Blind: Mayenne,0.10,50.0,1.3,1
+3,9,"Eligible set, naive threshold",,Blind: Eure-et-Loir,0.10,100.0,1.1,1
+3,10,"Eligible set, unweighted block test",,Brittany,0.10,58.0,36.2,1
+3,10,"Eligible set, unweighted block test",,US states,0.10,87.5,3.7,1
+3,10,"Eligible set, unweighted block test",,US years,0.10,77.8,10.0,1
+3,10,"Eligible set, unweighted block test",,US forward,0.10,49.6,5.0,1
+3,10,"Eligible set, unweighted block test",,Blind: Mayenne,0.10,48.8,1.4,1
+3,10,"Eligible set, unweighted block test",,Blind: Eure-et-Loir,0.10,97.9,1.1,1
+3,11,"GeoStop label-free, W1",,Brittany,0.10,11.4,33.4,1
+3,11,"GeoStop label-free, W1",,US states,0.10,50.8,2.2,1
+3,11,"GeoStop label-free, W1",,US years,0.10,32.1,6.3,1
+3,11,"GeoStop label-free, W1",,US forward,0.10,22.1,2.0,1
+3,11,"GeoStop label-free, W1",,Blind: Mayenne,0.10,23.3,0.9,1
+3,11,"GeoStop label-free, W1",,Blind: Eure-et-Loir,0.10,11.7,0.2,1
+3,12,"GeoStop label-free, W2",,Brittany,0.10,54.5,50.7,1
+3,12,"GeoStop label-free, W2",,US states,0.10,42.3,48.6,1
+3,12,"GeoStop label-free, W2",,US years,0.10,43.3,57.9,1
+3,12,"GeoStop label-free, W2",,US forward,0.10,31.7,49.2,1
+3,12,"GeoStop label-free, W2",,Blind: Mayenne,0.10,55.8,34.0,1
+3,12,"GeoStop label-free, W2",,Blind: Eure-et-Loir,0.10,88.3,21.1,1
+3,13,"Reference labels, n = 100",100,Brittany,0.10,3.1,27.9,1
+3,13,"Reference labels, n = 100",100,US states,0.10,1.1,40.2,1
+3,13,"Reference labels, n = 100",100,US years,0.10,0.8,43.4,1
+3,13,"Reference labels, n = 100",100,US forward,0.10,0.4,49.7,1
+3,13,"Reference labels, n = 100",100,Blind: Mayenne,0.10,5.0,7.5,1
+3,13,"Reference labels, n = 100",100,Blind: Eure-et-Loir,0.10,1.2,2.0,1
+3,14,"GeoStop audit, n = 100",100,Brittany,0.10,5.0,29.0,1
+3,14,"GeoStop audit, n = 100",100,US states,0.10,2.1,41.9,1
+3,14,"GeoStop audit, n = 100",100,US years,0.10,1.8,46.1,1
+3,14,"GeoStop audit, n = 100",100,US forward,0.10,1.5,51.1,1
+3,14,"GeoStop audit, n = 100",100,Blind: Mayenne,0.10,9.2,9.8,1
+3,14,"GeoStop audit, n = 100",100,Blind: Eure-et-Loir,0.10,1.2,1.9,1
+3,15,"Reference labels, n = 200",200,Brittany,0.10,3.1,38.8,1
+3,15,"Reference labels, n = 200",200,US states,0.10,1.7,43.4,1
+3,15,"Reference labels, n = 200",200,US years,0.10,2.2,49.7,1
+3,15,"Reference labels, n = 200",200,US forward,0.10,2.1,53.5,1
+3,15,"Reference labels, n = 200",200,Blind: Mayenne,0.10,7.5,18.8,1
+3,15,"Reference labels, n = 200",200,Blind: Eure-et-Loir,0.10,5.4,5.9,1
+3,16,"GeoStop audit, n = 200",200,Brittany,0.10,5.4,40.4,1
+3,16,"GeoStop audit, n = 200",200,US states,0.10,3.5,44.9,1
+3,16,"GeoStop audit, n = 200",200,US years,0.10,3.9,51.2,1
+3,16,"GeoStop audit, n = 200",200,US forward,0.10,2.9,54.9,1
+3,16,"GeoStop audit, n = 200",200,Blind: Mayenne,0.10,20.8,24.2,1
+3,16,"GeoStop audit, n = 200",200,Blind: Eure-et-Loir,0.10,3.8,5.5,1
+3,17,Oracle (all labels of the audit half),,Brittany,0.10,0.0,49.8,1
+3,17,Oracle (all labels of the audit half),,US states,0.10,7.1,47.0,1
+3,17,Oracle (all labels of the audit half),,US years,0.10,4.2,56.2,1
+3,17,Oracle (all labels of the audit half),,US forward,0.10,6.2,57.6,1
+3,17,Oracle (all labels of the audit half),,Blind: Mayenne,0.10,0.0,35.1,1
+3,17,Oracle (all labels of the audit half),,Blind: Eure-et-Loir,0.10,0.0,13.1,1
+4,1,"GeoStop label-free (W1, block test)",,Brittany,0.10,11.4,33.4,1
+4,1,"GeoStop label-free (W1, block test)",,US states,0.10,50.8,2.2,1
+4,1,"GeoStop label-free (W1, block test)",,US years,0.10,32.1,6.3,1
+4,1,"GeoStop label-free (W1, block test)",,US forward,0.10,22.1,2.0,1
+4,1,"GeoStop label-free (W1, block test)",,Blind: Mayenne,0.10,23.3,0.9,1
+4,1,"GeoStop label-free (W1, block test)",,Blind: Eure-et-Loir,0.10,11.7,0.2,1
+4,2,without AOA gate,,Brittany,0.10,12.9,35.1,1
+4,2,without AOA gate,,US states,0.10,52.0,2.3,1
+4,2,without AOA gate,,US years,0.10,41.7,7.1,1
+4,2,without AOA gate,,US forward,0.10,25.0,2.2,1
+4,2,without AOA gate,,Blind: Mayenne,0.10,22.1,1.0,1
+4,2,without AOA gate,,Blind: Eure-et-Loir,0.10,12.1,0.2,1
+4,3,clipping (99th percentile) instead of overlap trimming,,Brittany,0.10,38.0,49.4,1
+4,3,clipping (99th percentile) instead of overlap trimming,,US states,0.10,45.5,56.5,1
+4,3,clipping (99th percentile) instead of overlap trimming,,US years,0.10,35.6,59.2,1
+4,3,clipping (99th percentile) instead of overlap trimming,,US forward,0.10,20.0,50.9,1
+4,3,clipping (99th percentile) instead of overlap trimming,,Blind: Mayenne,0.10,55.8,37.8,1
+4,3,clipping (99th percentile) instead of overlap trimming,,Blind: Eure-et-Loir,0.10,54.2,20.4,1
+4,4,unit-level test instead of block test,,Brittany,0.10,15.9,33.8,1
+4,4,unit-level test instead of block test,,US states,0.10,59.3,2.4,1
+4,4,unit-level test instead of block test,,US years,0.10,44.3,8.1,1
+4,4,unit-level test instead of block test,,US forward,0.10,38.3,4.7,1
+4,4,unit-level test instead of block test,,Blind: Mayenne,0.10,25.0,0.9,1
+4,4,unit-level test instead of block test,,Blind: Eure-et-Loir,0.10,30.8,0.5,1
+4,5,earlier binomial test with design effect,,Brittany,0.10,6.6,31.9,1
+4,5,earlier binomial test with design effect,,US states,0.10,5.7,0.4,1
+4,5,earlier binomial test with design effect,,US years,0.10,2.5,1.9,1
+4,5,earlier binomial test with design effect,,US forward,0.10,1.2,0.4,1
+4,5,earlier binomial test with design effect,,Blind: Mayenne,0.10,0.8,0.4,1
+4,5,earlier binomial test with design effect,,Blind: Eure-et-Loir,0.10,6.7,0.1,1
+4,6,log-linear domain model,,Brittany,0.10,66.5,51.5,1
+4,6,log-linear domain model,,US states,0.10,44.7,42.4,1
+4,6,log-linear domain model,,US years,0.10,50.8,56.1,1
+4,6,log-linear domain model,,US forward,0.10,,,0
+4,6,log-linear domain model,,Blind: Mayenne,0.10,,,0
+4,6,log-linear domain model,,Blind: Eure-et-Loir,0.10,,,0
+4,7,GeoStop label-free (W2),,Brittany,0.10,54.5,50.7,1
+4,7,GeoStop label-free (W2),,US states,0.10,42.3,48.6,1
+4,7,GeoStop label-free (W2),,US years,0.10,43.3,57.9,1
+4,7,GeoStop label-free (W2),,US forward,0.10,31.7,49.2,1
+4,7,GeoStop label-free (W2),,Blind: Mayenne,0.10,55.8,34.0,1
+4,7,GeoStop label-free (W2),,Blind: Eure-et-Loir,0.10,88.3,21.1,1
+4,8,W2 with the earlier binomial test,,Brittany,0.10,51.2,50.3,1
+4,8,W2 with the earlier binomial test,,US states,0.10,19.0,42.9,1
+4,8,W2 with the earlier binomial test,,US years,0.10,18.6,50.3,1
+4,8,W2 with the earlier binomial test,,US forward,0.10,2.1,36.4,1
+4,8,W2 with the earlier binomial test,,Blind: Mayenne,0.10,39.6,31.8,1
+4,8,W2 with the earlier binomial test,,Blind: Eure-et-Loir,0.10,41.2,14.0,1
+5,1,Reference labels,50,Brittany,0.10,0.4,3.3,1
+5,1,Reference labels,50,US states,0.10,0.6,33.7,1
+5,1,Reference labels,50,US years,0.10,0.6,35.4,1
+5,1,Reference labels,50,US forward,0.10,0.8,42.7,1
+5,1,Reference labels,50,Blind: Mayenne,0.10,3.8,2.8,1
+5,1,Reference labels,50,Blind: Eure-et-Loir,0.10,1.7,0.7,1
+5,2,GeoStop audit,50,Brittany,0.10,0.1,1.2,1
+5,2,GeoStop audit,50,US states,0.10,1.2,38.2,1
+5,2,GeoStop audit,50,US years,0.10,1.0,38.3,1
+5,2,GeoStop audit,50,US forward,0.10,1.5,45.8,1
+5,2,GeoStop audit,50,Blind: Mayenne,0.10,3.8,2.1,1
+5,2,GeoStop audit,50,Blind: Eure-et-Loir,0.10,0.8,0.3,1
+5,3,Reference labels,100,Brittany,0.10,3.1,27.9,1
+5,3,Reference labels,100,US states,0.10,1.1,40.2,1
+5,3,Reference labels,100,US years,0.10,0.8,43.4,1
+5,3,Reference labels,100,US forward,0.10,0.4,49.7,1
+5,3,Reference labels,100,Blind: Mayenne,0.10,5.0,7.5,1
+5,3,Reference labels,100,Blind: Eure-et-Loir,0.10,1.2,2.0,1
+5,4,GeoStop audit,100,Brittany,0.10,5.0,29.0,1
+5,4,GeoStop audit,100,US states,0.10,2.1,41.9,1
+5,4,GeoStop audit,100,US years,0.10,1.8,46.1,1
+5,4,GeoStop audit,100,US forward,0.10,1.5,51.1,1
+5,4,GeoStop audit,100,Blind: Mayenne,0.10,9.2,9.8,1
+5,4,GeoStop audit,100,Blind: Eure-et-Loir,0.10,1.2,1.9,1
+5,5,Reference labels,200,Brittany,0.10,3.1,38.8,1
+5,5,Reference labels,200,US states,0.10,1.7,43.4,1
+5,5,Reference labels,200,US years,0.10,2.2,49.7,1
+5,5,Reference labels,200,US forward,0.10,2.1,53.5,1
+5,5,Reference labels,200,Blind: Mayenne,0.10,7.5,18.8,1
+5,5,Reference labels,200,Blind: Eure-et-Loir,0.10,5.4,5.9,1
+5,6,GeoStop audit,200,Brittany,0.10,5.4,40.4,1
+5,6,GeoStop audit,200,US states,0.10,3.5,44.9,1
+5,6,GeoStop audit,200,US years,0.10,3.9,51.2,1
+5,6,GeoStop audit,200,US forward,0.10,2.9,54.9,1
+5,6,GeoStop audit,200,Blind: Mayenne,0.10,20.8,24.2,1
+5,6,GeoStop audit,200,Blind: Eure-et-Loir,0.10,3.8,5.5,1
+5,7,Reference labels,400,Brittany,0.10,2.1,43.0,1
+5,7,Reference labels,400,US states,0.10,1.7,44.9,1
+5,7,Reference labels,400,US years,0.10,1.9,52.7,1
+5,7,Reference labels,400,US forward,0.10,1.5,55.8,1
+5,7,Reference labels,400,Blind: Mayenne,0.10,5.0,26.2,1
+5,7,Reference labels,400,Blind: Eure-et-Loir,0.10,2.9,7.5,1
+5,8,GeoStop audit,400,Brittany,0.10,2.8,43.4,1
+5,8,GeoStop audit,400,US states,0.10,4.5,46.5,1
+5,8,GeoStop audit,400,US years,0.10,5.0,54.1,1
+5,8,GeoStop audit,400,US forward,0.10,2.3,56.5,1
+5,8,GeoStop audit,400,Blind: Mayenne,0.10,16.2,29.3,1
+5,8,GeoStop audit,400,Blind: Eure-et-Loir,0.10,3.3,7.9,1
+8,1,Uncalibrated confidence (≥ 1 − α),,Orne,0.10,12.5,33.7,1
+8,1,Uncalibrated confidence (≥ 1 − α),,Gers,0.10,100.0,24.0,1
+8,2,i.i.d. calibration (binomial),,Orne,0.10,36.7,40.2,1
+8,2,i.i.d. calibration (binomial),,Gers,0.10,89.2,30.8,1
+8,3,"i.i.d. calibration, block test",,Orne,0.10,5.8,36.0,1
+8,3,"i.i.d. calibration, block test",,Gers,0.10,98.8,28.0,1
+8,4,Region-robust,,Orne,0.10,0.0,25.0,1
+8,4,Region-robust,,Gers,0.10,64.2,15.8,1
+8,5,Geographically weighted,,Orne,0.10,51.2,42.1,1
+8,5,Geographically weighted,,Gers,0.10,89.2,30.9,1
+8,6,Importance weighting (clipped),,Orne,0.10,0.0,27.8,1
+8,6,Importance weighting (clipped),,Gers,0.10,77.9,23.3,1
+8,7,COPA (Almeida et al. 2025),,Orne,0.10,100.0,99.8,1
+8,7,COPA (Almeida et al. 2025),,Gers,0.10,100.0,98.6,1
+8,8,COPA on GeoStop’s eligible set,,Orne,0.10,0.0,0.0,1
+8,8,COPA on GeoStop’s eligible set,,Gers,0.10,0.0,0.0,1
+8,9,"Eligible set, naive threshold",,Orne,0.10,62.5,0.6,1
+8,9,"Eligible set, naive threshold",,Gers,0.10,100.0,0.5,1
+8,10,"Eligible set, unweighted block test",,Orne,0.10,80.4,0.5,1
+8,10,"Eligible set, unweighted block test",,Gers,0.10,98.8,0.5,1
+8,11,"GeoStop label-free, W1",,Orne,0.10,2.5,0.2,1
+8,11,"GeoStop label-free, W1",,Gers,0.10,7.1,0.0,1
+8,12,"GeoStop label-free, W2",,Orne,0.10,0.0,20.2,1
+8,12,"GeoStop label-free, W2",,Gers,0.10,65.4,8.9,1
+8,13,"Reference labels, n = 100",100,Orne,0.10,2.5,6.6,1
+8,13,"Reference labels, n = 100",100,Gers,0.10,1.7,0.6,1
+8,14,"GeoStop audit, n = 100",100,Orne,0.10,4.2,8.0,1
+8,14,"GeoStop audit, n = 100",100,Gers,0.10,3.8,1.4,1
+8,15,"Reference labels, n = 200",200,Orne,0.10,3.3,14.6,1
+8,15,"Reference labels, n = 200",200,Gers,0.10,4.2,2.0,1
+8,16,"GeoStop audit, n = 200",200,Orne,0.10,7.1,18.1,1
+8,16,"GeoStop audit, n = 200",200,Gers,0.10,6.2,2.3,1
+8,17,Oracle (all labels of the audit half),,Orne,0.10,0.0,36.8,1
+8,17,Oracle (all labels of the audit half),,Gers,0.10,25.0,9.8,1

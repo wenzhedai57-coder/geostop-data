@@ -1,0 +1,56 @@
+table_row,domain,crop_class,share_pct
+1,FRH01 Côtes-d’Armor,temporary meadows,29
+1,FRH01 Côtes-d’Armor,maize,25
+1,FRH01 Côtes-d’Armor,permanent meadows,18
+1,FRH01 Côtes-d’Armor,wheat,17
+2,FRH02 Finistère,temporary meadows,28
+2,FRH02 Finistère,maize,26
+2,FRH02 Finistère,permanent meadows,26
+2,FRH02 Finistère,wheat,11
+3,FRH03 Ille-et-Vilaine,temporary meadows,32
+3,FRH03 Ille-et-Vilaine,maize,25
+3,FRH03 Ille-et-Vilaine,permanent meadows,19
+3,FRH03 Ille-et-Vilaine,wheat,16
+4,FRH04 Morbihan,temporary meadows,31
+4,FRH04 Morbihan,maize,26
+4,FRH04 Morbihan,permanent meadows,21
+4,FRH04 Morbihan,wheat,14
+5,IA Iowa,corn,58
+5,IA Iowa,soybean,39
+6,IL Illinois,corn,50
+6,IL Illinois,soybean,49
+7,MN Minnesota,corn,52
+7,MN Minnesota,soybean,37
+7,MN Minnesota,other crops,12
+8,NE Nebraska,corn,80
+8,NE Nebraska,soybean,19
+9,KS Kansas,winter wheat,42
+9,KS Kansas,grass/pasture,28
+9,KS Kansas,soybean,18
+9,KS Kansas,corn,9
+10,SD South Dakota,corn,38
+10,SD South Dakota,soybean,35
+10,SD South Dakota,other crops,25
+11,ND North Dakota,soybean,45
+11,ND North Dakota,corn,22
+11,ND North Dakota,other crops,22
+11,ND North Dakota,spring wheat,10
+12,"RPG source: Brittany (22, 29, 35, 56)",permanent grassland,26
+12,"RPG source: Brittany (22, 29, 35, 56)",maize,24
+12,"RPG source: Brittany (22, 29, 35, 56)",temporary grassland,18
+12,"RPG source: Brittany (22, 29, 35, 56)",winter wheat,14
+13,Blind target: Mayenne (53),permanent grassland,37
+13,Blind target: Mayenne (53),maize,24
+13,Blind target: Mayenne (53),temporary grassland,15
+13,Blind target: Mayenne (53),winter wheat,11
+14,Blind target: Eure-et-Loir (28),other,29
+14,Blind target: Eure-et-Loir (28),winter wheat,23
+14,Blind target: Eure-et-Loir (28),winter rapeseed,12
+14,Blind target: Eure-et-Loir (28),winter barley,11
+14,Blind target: Eure-et-Loir (28),permanent grassland,11
+15,Second blind target: Orne (61),permanent grassland,47
+15,Second blind target: Orne (61),maize,17
+15,Second blind target: Orne (61),winter wheat,14
+16,Second blind target: Gers (32),other,50
+16,Second blind target: Gers (32),permanent grassland,17
+16,Second blind target: Gers (32),winter wheat,14

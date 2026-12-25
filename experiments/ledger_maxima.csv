@@ -1,0 +1,10 @@
+method,group,audit_n,alpha,worst_any_date_violation_fraction
+E_bin_cumb,US years,400,0.10,0.155556
+E_bin_date,US forward,400,0.05,0.550000
+E_ref_cumb,FR Orne,400,0.10,0.033333
+L_bin_cumb,US states,400,0.15,0.223810
+L_bin_date,FR Mayenne,400,0.15,1.000000
+L_naive_cum,Brittany,200,0.05,1.000000
+L_ref_cum,FR Mayenne,200,0.15,0.433333
+L_ref_cumb,FR Mayenne,100,0.15,0.033333
+L_ref_date,FR Mayenne,400,0.15,1.000000

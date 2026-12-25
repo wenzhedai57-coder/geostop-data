@@ -1,0 +1,73 @@
+method,group,audit_n,alpha,any_date_violation_pct,final_issued_pct
+E_bin_cumb,Brittany,200,0.10,0.0,0.0
+E_bin_cumb,US states,200,0.10,0.5,80.8
+E_bin_cumb,US years,200,0.10,10.0,96.5
+E_bin_cumb,US forward,200,0.10,5.0,97.8
+E_bin_cumb,FR Mayenne,200,0.10,0.0,0.0
+E_bin_cumb,FR Eure-et-Loir,200,0.10,0.0,0.0
+E_bin_cumb,FR Orne,200,0.10,0.0,0.0
+E_bin_cumb,FR Gers,200,0.10,0.0,0.0
+E_bin_date,Brittany,200,0.10,5.0,26.2
+E_bin_date,US states,200,0.10,16.7,84.3
+E_bin_date,US years,200,0.10,32.2,99.7
+E_bin_date,US forward,200,0.10,31.7,100.0
+E_bin_date,FR Mayenne,200,0.10,0.0,0.0
+E_bin_date,FR Eure-et-Loir,200,0.10,0.0,0.0
+E_bin_date,FR Orne,200,0.10,0.0,0.0
+E_bin_date,FR Gers,200,0.10,0.0,0.0
+E_ref_cumb,Brittany,200,0.10,0.8,1.7
+E_ref_cumb,US states,200,0.10,0.0,74.7
+E_ref_cumb,US years,200,0.10,0.0,94.7
+E_ref_cumb,US forward,200,0.10,0.0,96.8
+E_ref_cumb,FR Mayenne,200,0.10,0.0,9.8
+E_ref_cumb,FR Eure-et-Loir,200,0.10,0.0,0.0
+E_ref_cumb,FR Orne,200,0.10,0.0,1.6
+E_ref_cumb,FR Gers,200,0.10,0.0,0.0
+L_bin_cumb,Brittany,200,0.10,3.3,45.5
+L_bin_cumb,US states,200,0.10,3.3,79.4
+L_bin_cumb,US years,200,0.10,2.2,93.2
+L_bin_cumb,US forward,200,0.10,5.0,96.8
+L_bin_cumb,FR Mayenne,200,0.10,0.0,0.0
+L_bin_cumb,FR Eure-et-Loir,200,0.10,0.0,0.0
+L_bin_cumb,FR Orne,200,0.10,0.0,0.0
+L_bin_cumb,FR Gers,200,0.10,0.0,0.0
+L_bin_date,Brittany,200,0.10,40.8,65.7
+L_bin_date,US states,200,0.10,22.9,82.8
+L_bin_date,US years,200,0.10,31.1,98.9
+L_bin_date,US forward,200,0.10,40.0,99.9
+L_bin_date,FR Mayenne,200,0.10,66.7,51.0
+L_bin_date,FR Eure-et-Loir,200,0.10,0.0,8.7
+L_bin_date,FR Orne,200,0.10,0.0,0.0
+L_bin_date,FR Gers,200,0.10,0.0,0.0
+L_naive_cum,Brittany,200,0.10,94.2,67.1
+L_naive_cum,US states,200,0.10,84.8,85.5
+L_naive_cum,US years,200,0.10,91.1,97.8
+L_naive_cum,US forward,200,0.10,91.7,99.3
+L_naive_cum,FR Mayenne,200,0.10,96.7,62.1
+L_naive_cum,FR Eure-et-Loir,200,0.10,86.7,39.3
+L_naive_cum,FR Orne,200,0.10,96.7,71.0
+L_naive_cum,FR Gers,200,0.10,100.0,36.9
+L_ref_cum,Brittany,200,0.10,22.5,59.7
+L_ref_cum,US states,200,0.10,13.8,80.5
+L_ref_cum,US years,200,0.10,20.0,94.5
+L_ref_cum,US forward,200,0.10,18.3,96.8
+L_ref_cum,FR Mayenne,200,0.10,40.0,44.0
+L_ref_cum,FR Eure-et-Loir,200,0.10,30.0,25.5
+L_ref_cum,FR Orne,200,0.10,36.7,40.3
+L_ref_cum,FR Gers,200,0.10,23.3,9.9
+L_ref_cumb,Brittany,200,0.10,1.7,30.4
+L_ref_cumb,US states,200,0.10,0.5,75.3
+L_ref_cumb,US years,200,0.10,0.0,90.0
+L_ref_cumb,US forward,200,0.10,0.0,95.0
+L_ref_cumb,FR Mayenne,200,0.10,0.0,0.0
+L_ref_cumb,FR Eure-et-Loir,200,0.10,0.0,0.0
+L_ref_cumb,FR Orne,200,0.10,0.0,1.3
+L_ref_cumb,FR Gers,200,0.10,0.0,0.0
+L_ref_date,Brittany,200,0.10,51.7,67.1
+L_ref_date,US states,200,0.10,18.1,82.3
+L_ref_date,US years,200,0.10,30.0,98.7
+L_ref_date,US forward,200,0.10,36.7,99.9
+L_ref_date,FR Mayenne,200,0.10,60.0,47.3
+L_ref_date,FR Eure-et-Loir,200,0.10,26.7,23.0
+L_ref_date,FR Orne,200,0.10,36.7,42.8
+L_ref_date,FR Gers,200,0.10,26.7,9.8

@@ -1,0 +1,17 @@
+table_row,domain,start_year,end_year,unit,used_count,reported_parcel_population,window_count,median_valid_obs_min,median_valid_obs_max
+1,FRH01 Côtes-d’Armor,2017,2017,parcel,24999,178632,,13,13
+2,FRH02 Finistère,2017,2017,parcel,24998,140782,,14,14
+3,FRH03 Ille-et-Vilaine,2017,2017,parcel,24997,166367,,14,14
+4,FRH04 Morbihan,2017,2017,parcel,24994,122708,,14,14
+5,IA Iowa,2019,2021,pixel,12000,,,38,38
+6,IL Illinois,2019,2021,pixel,12000,,,19,19
+7,MN Minnesota,2019,2021,pixel,12000,,,36,36
+8,NE Nebraska,2019,2021,pixel,12000,,,20,20
+9,KS Kansas,2019,2021,pixel,12000,,,27,27
+10,SD South Dakota,2019,2021,pixel,12000,,,19,19
+11,ND North Dakota,2019,2021,pixel,12000,,,39,39
+12,"RPG source: Brittany (22, 29, 35, 56)",2018,2019,parcel_year,79479,,20,34,39
+13,Blind target: Mayenne (53),2020,2020,parcel,14979,,6,49,49
+14,Blind target: Eure-et-Loir (28),2020,2020,parcel,7162,,6,48,48
+15,Second blind target: Orne (61),2021,2021,parcel,10874,,6,34,34
+16,Second blind target: Gers (32),2021,2021,parcel,11546,,6,27,27

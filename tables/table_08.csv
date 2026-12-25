@@ -1,0 +1,18 @@
+Method,Orne,Gers
+Uncalibrated confidence (≥ 1 − α),12.5 / 33.7,100.0 / 24.0
+i.i.d. calibration (binomial),36.7 / 40.2,89.2 / 30.8
+"i.i.d. calibration, block test",5.8 / 36.0,98.8 / 28.0
+Region-robust,0.0 / 25.0,64.2 / 15.8
+Geographically weighted,51.2 / 42.1,89.2 / 30.9
+Importance weighting (clipped),0.0 / 27.8,77.9 / 23.3
+COPA (Almeida et al. 2025),100.0 / 99.8,100.0 / 98.6
+COPA on GeoStop’s eligible set,0.0 / 0.0,0.0 / 0.0
+"Eligible set, naive threshold",62.5 / 0.6,100.0 / 0.5
+"Eligible set, unweighted block test",80.4 / 0.5,98.8 / 0.5
+"GeoStop label-free, W1",2.5 / 0.2,7.1 / 0.0
+"GeoStop label-free, W2",0.0 / 20.2,65.4 / 8.9
+"Reference labels, n = 100",2.5 / 6.6,1.7 / 0.6
+"GeoStop audit, n = 100",4.2 / 8.0,3.8 / 1.4
+"Reference labels, n = 200",3.3 / 14.6,4.2 / 2.0
+"GeoStop audit, n = 200",7.1 / 18.1,6.2 / 2.3
+Oracle (all labels of the audit half),0.0 / 36.8,25.0 / 9.8

@@ -1,0 +1,9 @@
+table_row,probabilities,audit_test,development_worst_violation_pct,development_release_score_pct,second_blind_worst_violation_pct
+1,Boosted trees,Reference labels,10.4,31.7,8.8
+2,Boosted trees,Audit mode,20.8,33.4,11.7
+3,Boosted trees,"A1, wild cluster bootstrap",25.3,36.5,15.0
+4,Boosted trees,"A2, γ from the source",21.2,33.8,11.7
+5,ELECTS,Reference labels,7.5,35.7,12.1
+6,ELECTS,Audit mode,11.2,36.6,22.1
+7,ELECTS,"A1, wild cluster bootstrap",17.0,43.5,21.2
+8,ELECTS,"A2, γ from the source (selected)",11.5,37.0,18.8

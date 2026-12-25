@@ -1,0 +1,19 @@
+classifier,test,group,audit_n,alpha,worst_violation_pct
+E,A1,FR Orne,400,0.10,21.2
+E,A2,FR Orne,400,0.10,18.8
+E,bin,US years,400,0.10,10.4
+E,bindeff,US years,200,0.10,4.0
+E,binskip,FR Orne,400,0.10,20.0
+E,block,FR Orne,400,0.10,12.1
+E,naive,FR Orne,50,0.05,76.7
+E,pp,FR Orne,400,0.10,22.1
+E,unit,FR Orne,400,0.15,15.4
+L,A1,Brittany,50,0.05,25.3
+L,A2,FR Mayenne,200,0.10,21.2
+L,bin,FR Mayenne,400,0.15,14.6
+L,bindeff,FR Mayenne,200,0.10,5.0
+L,binskip,FR Mayenne,200,0.15,16.7
+L,block,FR Mayenne,200,0.15,10.4
+L,naive,FR Gers,200,0.05,89.2
+L,pp,FR Mayenne,200,0.10,20.8
+L,unit,FR Mayenne,400,0.15,17.5

@@ -1,0 +1,5 @@
+region,archive,bytes,provider_checksum,provider_url
+FRH01,l2a_frh01.zip,603931133,md5:d195bc0fc37dae229586128cf9f5ed98,https://zenodo.org/api/records/14585341/files/l2a_frh01.zip/content
+FRH02,l2a_frh02.zip,497869963,md5:dfd01db33c65eb28e694675b32cf9c1a,https://zenodo.org/api/records/14585341/files/l2a_frh02.zip/content
+FRH03,l2a_frh03.zip,557361419,md5:1d3a40642f05ed3efe18ec704209486e,https://zenodo.org/api/records/14585341/files/l2a_frh03.zip/content
+FRH04,l2a_frh04.zip,430707606,md5:74857246d7958bbd518c9a6b56e8f939,https://zenodo.org/api/records/14585341/files/l2a_frh04.zip/content
